@@ -1,0 +1,45 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+
+# Vector Store / Data
+src/vector_store/chroma/
+src/ingestion/extracted/
+.cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Large Files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+!sample_documents/

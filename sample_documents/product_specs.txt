@@ -1,0 +1,5 @@
+Nexus Pro System Specifications
+Processor: NextGen Z9 Octa-core
+Memory: 32GB LPDDR5X
+Storage: 1TB NVMe Gen 4 SSD
+Connectivity: Wi-Fi 7, Bluetooth 5.4, 10Gbps Ethernet

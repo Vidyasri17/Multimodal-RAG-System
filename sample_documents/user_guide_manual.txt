@@ -1,0 +1,5 @@
+Nexus AI User Guide
+1. Installation: pip install nexus-ai
+2. Configuration: Set NEXUS_API_KEY in .env
+3. Basic Usage: Use client.generate() to generate content.
+4. Troubleshooting: Check system logs for connection errors.
